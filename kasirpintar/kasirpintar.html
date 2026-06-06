@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KasirPintar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="kasirpintar.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar px-4 navbar-custom">
+        <span class="navbar-brand mb-0 h1 text-white fw-bold">
+            Kasir<span class="brand-highlight">Pintar</span>
+        </span>
+        <button class="btn btn-outline-light btn-sm">Struktur Kontrol JS</button>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container my-4">
+        <div class="row g-4">
+
+            <!-- Form Input -->
+            <div class="col-md-4">
+                <div class="card shadow-sm p-4">
+                    <h6 class="fw-bold title-color">Input Barang</h6>
+                    <div class="mb-3">
+                        <label class="form-label">Nama Barang</label>
+                        <input type="text" id="namaBarang" class="form-control"
+                            placeholder="Contoh: Kopi Susu">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Harga (Rp)</label>
+                        <input type="number" id="hargaBarang" class="form-control" value="0">
+                    </div>
+                    <button class="btn btn-tambah w-100 text-white fw-bold"
+                        onclick="tambahItem()">
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <!-- Daftar Keranjang -->
+            <div class="col-md-8">
+                <div class="card shadow-sm p-4">
+                    <h6 class="fw-bold title-color">Daftar Keranjang Belanja</h6>
+                    <table class="table mt-2">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Nama Barang</th>
+                                <th class="fw-medium">Harga</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelItem">
+                            <tr>
+                                <td colspan="3" class="text-center text-muted py-4">
+                                    Belum ada barang di keranjang.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <hr>
+
+                    <!-- Ringkasan Pembayaran -->
+                    <div class="d-flex justify-content-between">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">Rp 0</span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <span id="infoDiskon">Diskon (0%):</span>
+                        <span id="potonganHarga">- Rp 0</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between">
+                        <span class="fw-bold title-color">Total Bayar:</span>
+                        <span id="totalBayar">Rp 0</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>© 2026 Pengenalan Perancangan Web-25.12.3471</footer>
+
+    <script src="kasirpintar.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

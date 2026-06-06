@@ -1,0 +1,57 @@
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.navbar-custom {
+    background-color: #0d9488;
+}
+
+.brand-highlight {
+    color: #ffc107;
+}
+
+.title-color {
+    color: #0d9488;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.btn-tambah {
+    background-color: #0d9488;
+}
+
+.btn-tambah:hover {
+    background-color: #0a7c71;
+}
+
+#totalBayar {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #0d9488;
+}
+
+#infoDiskon {
+    color: #dc3545;
+}
+
+#potonganHarga {
+    color: #dc3545;
+}
+
+footer {
+    background-color: #0d9488;
+    color: white;
+    text-align: center;
+    padding: 16px;
+}
